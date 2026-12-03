@@ -1,7 +1,7 @@
 # Hệ thống trade cho khung M1
-  - [Link to Repo](https://github.com/phucoding286/trading-algorithm-by-phu-1mtimeframe)
+  - [Link to Repo M1 System](https://github.com/phucoding286/trading-algorithm-by-phu-1mtimeframe)
 
 #
 
 # Hệ thống trade cho khung 1S
-  - [Link to Repo](https://github.com/phucoding286/trading-algorithm-by-phu-1stimeframe)
+  - [Link to Repo 1S System](https://github.com/phucoding286/trading-algorithm-by-phu-1stimeframe)
